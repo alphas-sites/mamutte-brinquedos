@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mamutte Brinquedos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f9fa;
+color:#333;
+}
+
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('capa.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero img{
+width:180px;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+line-height:1.8;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#ff6b35;
+color:white;
+text-decoration:none;
+font-weight:bold;
+border-radius:10px;
+}
+
+section{
+padding:80px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.titulo{
+text-align:center;
+font-size:45px;
+margin-bottom:40px;
+color:#ff6b35;
+}
+
+.sobre{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+line-height:1.8;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.card h3{
+color:#ff6b35;
+margin-bottom:15px;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.avaliacoes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.avaliacao{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+iframe{
+width:100%;
+height:400px;
+border:none;
+border-radius:15px;
+}
+
+.contato{
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.contato p{
+margin:15px 0;
+font-size:18px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:70px;
+height:70px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+text-decoration:none;
+color:white;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<img src="logo.png" alt="Mamutte Brinquedos">
+
+<h1>Mamutte Brinquedos</h1>
+
+<p>
+🧸 Fabricando diversão e felicidade para crianças.
+<br><br>
+Brinquedos de qualidade, segurança e muita criatividade para todas as idades.
+</p>
+
+<a href="tel:4733841281" class="btn">
+Entrar em Contato
+</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2 class="titulo">Sobre a Empresa</h2>
+
+<div class="sobre">
+
+<p>
+A Mamutte Brinquedos é uma fabricante dedicada a criar brinquedos de qualidade,
+proporcionando diversão, aprendizado e momentos especiais para as crianças.
+</p>
+
+<p>
+Com compromisso com a segurança e a durabilidade dos produtos,
+a empresa busca desenvolver brinquedos que encantam gerações.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Nossos Produtos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🧸 Brinquedos Educativos</h3>
+<p>Desenvolvimento e diversão para as crianças.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Brinquedos Criativos</h3>
+<p>Estimule a imaginação e criatividade.</p>
+</div>
+
+<div class="card">
+<h3>👨‍👩‍👧‍👦 Diversão para a Família</h3>
+<p>Momentos especiais para todas as idades.</p>
+</div>
+
+<div class="card">
+<h3>⭐ Qualidade Garantida</h3>
+<p>Produtos seguros e duráveis.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Galeria</h2>
+
+<div class="galeria">
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+<img src="foto5.jpg">
+<img src="foto6.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Avaliações</h2>
+
+<div class="avaliacoes">
+
+<div class="avaliacao">
+⭐⭐⭐⭐⭐
+<br><br>
+"Produtos de ótima qualidade que fazem qualquer criança feliz!"
+</div>
+
+<div class="avaliacao">
+⭐⭐⭐⭐⭐
+<br><br>
+"Brinquedos de qualidade e excelente atendimento."
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Localização</h2>
+
+<iframe src="https://www.google.com/maps?q=Rua+Monteiro+Lobato+1023+Timbo+SC&output=embed"></iframe>
+
+</section>
+
+<section>
+
+<h2 class="titulo">Contato</h2>
+
+<div class="contato">
+
+<p>📍 Rua Monteiro Lobato, 1023 - Fritz Lorenz, Timbó - SC</p>
+
+<p>📞 (47) 3384-1281</p>
+
+<p>⭐ Avaliação 5,0</p>
+
+<p>🧸 Fabricante de brinquedos de qualidade</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Mamutte Brinquedos - Todos os direitos reservados.
+</p>
+
+</footer>
+
+<a href="https://wa.me/554733841281" class="whatsapp">
+💬
+</a>
+
+</body>
+</html>
